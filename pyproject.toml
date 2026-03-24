@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "first-pytorch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9.6"
+dependencies = [
+    "certifi>=2026.1.4",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.9.4",
+    "mlxtend>=0.23.4",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.6.1",
+    "tensorboard>=2.20.0",
+    "torch>=2.8.0",
+    "torchinfo>=1.8.0",
+    "torchmetrics>=1.8.2",
+    "torchvision>=0.23.0",
+    "tqdm>=4.67.2",
+]
+
+[project.scripts]
+train = "first_pytorch.train:main"
+transfer= "first_pytorch.transfer:main"
+vit= "first_pytorch.vit:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
